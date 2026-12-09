@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iptv-usa-4k-streaming.vercel.app/sitemap.xml
